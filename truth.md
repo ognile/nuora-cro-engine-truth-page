@@ -1,593 +1,930 @@
-# Nuora CRO Engine Truth Page
+# Nuora CRO Leverage Source of Truth
 
-## Core operating truth
+## What this document is
 
-CRO is not page polishing.
+This is the operating manual for turning Nuora’s CRO engine into leverage.
 
-CRO is the commercial system that turns customer understanding into higher revenue per visitor, stronger subscription economics, faster learning, and cleaner scale.
+After reading this, the goal is simple:
 
-The engine works only when four things compound together:
+- know exactly what the Head of CRO should focus on
+- know what the Head of CRO should not touch
+- know what defines success
+- know what wastes time
+- know what the designer must prove before getting trust
+- know what the developer must prove before getting trust
+- know how agentic engineering should compress the whole loop
+- know how to structure scorecards, paid tests, and weekly operating cadence
 
-1. customer mechanism
-2. offer architecture
-3. high-trust design
-4. fast, safe implementation
+This is not a theory doc.
 
-If one layer is weak, the whole system leaks.
+It is distilled from the evidence pool:
 
-A strong CRO engine does not ask, “what can we change?”
+- **6,776 Discord messages** across **346 threads/channels**
+- **2,239 primary operator-authored Discord messages**
+- **24 dated evidence-ledger rows** with source, quote, consequence, and confidence
+- **54 last-60-days Fathom calls scanned**
+- **18 priority calls shortlisted**
+- **1,369 priority-call minutes**
+- **24 local transcript files**, roughly **2.1MB**
+- **260 DTC CRO / offer / design pattern posts/articles**
+- internal hiring and role-context files for the Head of CRO, designer, and developer pod
 
-It asks:
+The evidence says one thing clearly:
 
-**what customer belief, friction, value perception, or economic bottleneck can we test fastest with clean data and minimal operational drag?**
-
----
-
-## Evidence base
-
-This memo is grounded in a multi-source operating review:
-
-- **Discord L60D performance corpus:** 6,776 exported Discord messages across 346 threads/channels.
-- **Primary operator-authored subset:** 2,239 messages.
-- **Discord scope:** `cro-chat`, `team-chat`, `ads-chat-ollie`, `cro-inspo`, `ads-inspo`, `lucky-ops`, plus active and archived threads.
-- **L60D evidence ledger:** 24 dated incident rows with source, participants, direct quotes, consequence, confidence, and inclusion decision.
-- **Fathom call scan:** 54 calls fetched in the last-60-days window.
-- **Fathom shortlist:** 18 priority calls, 15 A-priority and 3 B-priority, totaling 1,369 shortlisted minutes.
-- **Transcript library:** 24 local transcript files, 2.1MB total.
-- **CRO / core-team call cluster:** repeated calls involving CRO strategy, offer structure, PDP direction, implementation bottlenecks, checkout/cart testing, and team operating cadence.
-- **External pattern corpus:** 260 DTC CRO / offer / design posts, including long-form posts and articles.
-- **Role / implementation context:** full uploaded context on designer and developer bottlenecks, including a call transcript and specific examples of desired proof-of-work.
-
-The evidence was used for principles, not names.
-
-People and calls are useful only where they reveal repeatable operating truth.
+**Nuora does not need more ideas. Nuora needs a machine that turns the right ideas into clean customer-facing tests fast, with taste, clean data, and low cognitive drag.**
 
 ---
 
-## The CRO engine is a revenue system, not a design project
+# 1. The core machine
 
-The front-end funnel decides more than conversion rate.
+Nuora’s CRO engine has four layers:
 
-It shapes:
+1. **Commercial strategy**: customer truth, avatar, belief shift, offer, AOV, RPV, subscription economics, LTV/CAC.
+2. **Page and funnel architecture**: PDP, LP, quiz, advertorial, offer block, buy box, cart, checkout, post-purchase.
+3. **Taste and trust execution**: hierarchy, typography, product imagery, proof, warmth, premium feel, mobile decision flow.
+4. **Fast technical implementation**: Shopify/CheckoutChamp, tracking, A/B testing, rollback, page speed, analytics preservation.
+
+The Head of CRO owns the machine.
+
+The designer and developer are the implementation pod.
+
+The implementation pod exists to make the Head of CRO more powerful, not more busy.
+
+If the Head of CRO has to become the designer’s taste brain or the developer’s project manager, the pod is failing.
+
+---
+
+# 2. Head of CRO: real mission
+
+The Head of CRO owns front-end commercial efficiency.
+
+Not “page tweaks.”
+
+Not “copy.”
+
+Not “nice landing pages.”
+
+The role owns the chain:
+
+**ad promise → customer belief → page structure → offer architecture → subscription frame → checkout path → post-purchase economics → learning loop.**
+
+The Head of CRO should be able to answer:
+
+- what customer belief is blocking purchase?
+- what offer structure makes the higher-value choice logical?
+- what should the page make the customer understand before the buy box?
+- what should be above the fold?
+- what proof is missing?
+- what is the smallest clean test?
+- what metric should move?
+- what result would make us scale, cut, or iterate?
+- what learning must be stored so the next test is sharper?
+
+## Head of CRO focus areas
+
+### 1. offer architecture
+
+The offer is the business model.
+
+The Head of CRO should focus heavily on:
 
 - AOV
 - RPV
 - subscription take rate
-- rebill quality
-- LTV
-- CAC tolerance
-- customer trust
-- ability to scale paid traffic
+- first-90-day LTV:CAC
+- monthly subscription value
+- bundle/protocol framing
+- premium-tier anchoring
+- buy-box hierarchy
+- trial vs core vs serious-buyer path
+- post-purchase upsell quality
+- cadence logic, especially 30/28-day or 90-day protocols
 
-A PDP, landing page, offer block, checkout path, quiz, post-purchase flow, and subscription frame should not be judged separately. They are one commercial system.
+The Head of CRO should not treat the offer as a UI module.
 
-A page can look better and still make the business worse.
+The offer decides whether paid traffic can scale profitably.
 
-A page can convert lower and still make the business more money if AOV and revenue per visitor rise enough.
+### 2. customer mechanism
 
-Example from the source principles:
+Every major test must connect to a customer mechanism:
 
-- CVR drops from **2.4% to 2.1%**
-- AOV rises from **£42 to £68**
-- RPV moves from roughly **£1.01 to £1.43**
-- revenue per visitor increases by roughly **41%**
+- belief shift
+- objection removal
+- trust gap
+- routine creation
+- identity upgrade
+- perceived value increase
+- perceived risk reduction
+- timeframe clarity
+- proof requirement
 
-So the correct question is not only:
+If there is no mechanism, it is not a CRO test. It is a random change.
 
-“did conversion rate go up?”
+### 3. above-the-fold and offer framing
 
-The better question is:
+The highest-leverage page zones are:
 
-**did this visitor become worth more without damaging future retention or customer quality?**
+- above the fold
+- hero promise
+- proof near the first decision
+- offer/buy-box structure
+- subscription/default choice framing
+- CTA language
+- review/proof density
+- comparison and mechanism sections
 
----
+The Head of CRO should not spend equal attention across every page section.
 
-## Offer architecture is the business model
+Not all pixels are equal.
 
-The offer is not a buy box.
+### 4. test design and data quality
 
-The offer determines what the customer believes the product is worth, how seriously they commit, how much cash comes in upfront, and whether the subscription model can survive paid traffic.
+The Head of CRO owns clean learning.
 
-Weak offer framing says:
+A test must define:
 
-- buy 3 and save
-- bundle and save
-- subscribe and save
-- one-time or subscription
+- hypothesis
+- exact variable
+- control
+- variant
+- traffic source
+- measurement method
+- primary metric
+- secondary metrics
+- success threshold
+- decision rule
+- rollback rule
 
-Strong offer framing says:
+Changing several major variables at once creates confusion, not learning.
 
-- this is the complete protocol
-- this is the realistic transformation window
-- this is why the full supply matters
-- this is how consistency protects the result
-- this is the obvious path if you are serious
+PDP and offer are both giant levers. Test them carefully.
 
-A strong offer gives the customer multiple logical ways to spend more than they originally planned.
-
-The basic ladder:
-
-1. **Entry option:** lowest-friction trial.
-2. **Core option:** the sensible default.
-3. **Premium option:** serious-buyer protocol.
-
-The premium tier does not need huge volume to matter. Even a **5% premium-tier take rate** can raise AOV and anchor the whole page upward.
-
-Without a premium tier, the middle tier becomes the ceiling.
-
-With a strong premium tier, the middle tier feels reasonable.
-
-Example architecture:
-
-- **£40** one-month starter
-- **£99** three-month transformation
-- **£175** six-month protocol with added value
-
-The point is not the exact numbers.
-
-The point is the frame:
-
-**the customer should not be choosing between cheap and expensive. she should be choosing how seriously she wants the result.**
-
----
-
-## Subscription must feel like continuity, not a billing trap
-
-“Subscribe and save 10–20%” is weak because it makes the customer think about billing risk.
-
-The customer starts asking:
-
-- what if I forget to cancel?
-- what if I do not like it?
-- what if I do not need it again?
-- why am I committing before I trust this?
-
-A stronger subscription frame is built around continuity of outcome.
-
-The customer should feel:
-
-- I do not want to run out
-- this needs consistency
-- the result takes time
-- this is part of my routine now
-- the longer protocol is more serious
-- the subscription protects my progress
-
-For supplements, the realistic visible-result window is often **60–90 days**.
-
-For skincare, **28–90 days**.
-
-For fitness, **30–60 days**.
-
-For hair care, **60–90 days**.
-
-A 90-day frame is powerful because it is long enough to feel real and short enough to feel doable.
-
-The subscription should not be hidden inside the product selector.
-
-It should be connected to:
-
-- the mechanism
-- the time-to-result
-- the routine
-- the risk of stopping too early
-- the identity the customer wants to maintain
-
-For Nuora-style economics, the target is not just “more subscribers.”
-
-The better target is **higher-quality monthly subscription value**, ideally trending toward **$50+ monthly value across the store** where possible.
-
-If monthly value and rebill quality improve, CAC tolerance expands.
-
-That can make **$60, $100, or higher CAC** workable in ways a weak offer cannot support.
-
----
-
-## Bundles should be protocols, not discounts
-
-A bundle is weak when it is just more units at a lower price.
-
-A bundle is strong when it solves a full sequence of the customer’s problem.
-
-Weak language:
-
-- buy more, save more
-- 3-pack
-- stock up
-- bundle and save
-
-Strong language:
-
-- 90-day transformation
-- complete gut protocol
-- full replenishment system
-- 3-step routine
-- reset phase + consistency phase
-
-The discount comes last.
-
-The outcome comes first.
-
-The correct order:
-
-1. result
-2. timeframe
-3. mechanism
-4. why the full supply matters
-5. then savings
-
-Source pattern range:
-
-- subscription/bundle framing lifts often sit around **25–35% AOV lift**
-- cited average lift: **31%**
-- cited range: **18–47%**
-
-The exact lift is not the point.
-
-The principle is:
-
-**customers spend more when the higher spend feels like the complete solution, not the upsell.**
-
----
-
-## Taste is a conversion variable
-
-Design is not decoration.
-
-Design changes trust, perceived value, comprehension speed, and buying confidence.
-
-Cold traffic decides fast.
-
-The source corpus preserves several useful public benchmarks:
-
-- **94%** of first impressions are design-related.
-- **75%** of consumers judge company credibility from website design.
-- brand impressions form in roughly **7 seconds** or less.
-- **38%** of people stop engaging if layout or content is unattractive.
-
-For a health brand, the design lane is narrow.
-
-It must be:
-
-- premium, but not cold
-- scientific, but not sterile
-- warm, but not cheap
-- simple, but not basic
-- trustworthy, but not boring
-
-Bad design is not just ugly.
-
-Bad design makes the offer feel riskier, cheaper, less legitimate, or harder to understand.
-
-Strong design controls:
-
-- what the customer sees first
-- what feels safe
-- what feels premium
-- what option feels default
-- what result feels believable
-- what mechanism feels real
-- what action feels obvious
-
-Product images are part of the funnel.
-
-They should educate, build belief, show mechanism, handle objections, create trust, and reinforce the offer logic.
-
-If images only show the bottle, they are underused.
-
----
-
-## Customer mechanism comes before tactic
-
-The evidence repeatedly shows the same mistake pattern:
-
-idea → execution → stakeholder motion → unclear variable → senior reframe → partial correction
-
-The stronger pattern is:
-
-problem → customer mechanism → smallest safe test → isolated variable → controlled launch → clean record → decision
-
-Before choosing a tactic, answer:
-
-- what belief are we changing?
-- what objection are we reducing?
-- what friction are we removing?
-- what value perception are we increasing?
-- what routine are we making feel natural?
-- what metric should move if this is true?
-
-A gift, cart, bundle, quiz, image, headline, or subscription block is only useful if it changes a specific customer mechanism.
-
-If the mechanism is unclear, implementation is premature.
-
----
-
-## Do not test two giant levers at once
-
-A test is only useful if the team can explain what changed.
-
-PDP, offer, pricing, cart behavior, subscription framing, image hierarchy, copy, and checkout flow are all major variables.
-
-Changing several at once can produce a result without producing learning.
-
-The rule:
-
-**if the goal is learning, isolate the variable.**
-
-A better sequence:
+A useful sequence:
 
 1. current PDP + current offer
 2. new PDP + current offer
 3. new PDP + new offer
 4. new PDP + new offer + post-purchase layer
 
-This avoids the common trap:
+### 5. operating memory
 
-“it won” but nobody knows why.
+The Head of CRO owns the test ledger.
 
-Or worse:
-
-“it lost” but the good part was buried under a different bad variable.
-
----
-
-## Speed is only leverage when the test is safe
-
-Fast execution is valuable only when paired with judgment.
-
-The evidence shows a repeated failure mode:
-
-- acting before reducing the test
-- involving suppliers too early
-- moving live funnel paths before variable clarity
-- relying on assumptions as source of truth
-- fixing after conversion damage appears
-
-The better execution standard:
-
-1. define the risky assumption
-2. reduce it to the smallest safe customer-facing test
-3. avoid supplier/ops complexity until the idea earns it
-4. isolate the variable
-5. define expected metric movement
-6. limit exposure
-7. capture before/after state
-8. monitor early signal
-9. roll back quickly if the signal is bad
-
-Speed without rollback logic is not speed.
-
-It is rework with higher stakes.
-
----
-
-## A test without memory is wasted intelligence
-
-A CRO engine needs a durable experiment record.
-
-Not because documentation is nice.
-
-Because without memory, every test dies in chat, calls, screenshots, and people’s heads.
-
-The minimum test record:
+The minimum record:
 
 - date
 - owner
-- page / offer touched
-- exact variable changed
-- hypothesis
+- page/funnel
+- traffic source
 - control screenshot
 - variant screenshot
-- traffic/sample size
+- exact variable changed
+- hypothesis
+- sample size / traffic
 - CVR
 - AOV
 - RPV
 - subscription take rate
-- retention or rebill signal where relevant
+- CPA / ROAS where relevant
+- LTV/rebill signal where relevant
+- result
 - decision
 - next action
 
-The point is not admin.
-
-The point is compounding.
-
-A team should be able to look at the record and know:
-
-- what was believed
-- what was tested
-- what happened
-- what was learned
-- what should happen next
-
-If the team needs another call to reconstruct the test, the record failed.
+If the team needs a call to reconstruct what happened, the system failed.
 
 ---
 
-## Implementation pod truth
+# 3. Head of CRO: what not to focus on
 
-The implementation pod exists to turn high-intent CRO thinking into shipped customer-facing tests.
+The evidence shows a clear trap:
 
-The pod needs three distinct brains:
+**The Head of CRO gets pulled into low-leverage execution because the implementation pod cannot translate intent into output.**
 
-1. **CRO / commercial owner:** customer truth, offer logic, prioritization, readback, test design.
-2. **Designer:** trust, hierarchy, premium feel, clarity, taste, visual mechanism.
-3. **Developer:** AI-native Shopify execution, tracking safety, fast iteration, rollback discipline.
+That must be protected against.
 
-The designer is not just a Figma executor.
+## Do not focus on pure aesthetic execution
 
-The developer is not just a ticket closer.
+The Head of CRO should define:
 
-Both need to understand why the page exists before touching pixels or code.
+- customer mechanism
+- section purpose
+- hierarchy
+- proof needed
+- offer logic
+- decision flow
+- success criteria
 
-A good designer reduces the CRO owner’s cognitive load.
+The designer should turn this into high-trust visual execution.
 
-A weak designer creates hidden work by needing every commercial, hierarchy, and taste decision explained.
+If the Head of CRO is manually making design variants, fixing spacing, fighting typography, or generating every visual direction, the designer is creating negative leverage.
 
-A good developer turns clear scope into production-ready output fast.
+## Do not become the developer’s project manager
 
-A weak developer creates hidden work through delays, fragile implementation, tracking mistakes, unclear ownership, and hourly drag.
+The Head of CRO should not chase:
 
-For scoped production-like Shopify work, the expected cadence should often be **same day to 24h** when scope is clear.
+- basic implementation status
+- file-level confusion
+- repeated QA misses
+- analytics that should have been preserved
+- rollback logic that should have been defined upfront
+- vague technical blockers with no proposed solution
 
-If implementation takes days before the business can even see data, the cost is not only dev time.
+A good developer brings:
 
-The cost is delayed learning.
+- what changed
+- what files changed
+- how it was tested
+- what risks remain
+- how to roll back
+- when it can go live
+
+## Do not over-index on ops and CX unless it affects front-end efficiency
+
+The Head of CRO can use support messages, complaints, reviews, and CS patterns as customer research.
+
+But the role should not drift into owning support operations.
+
+The useful question is:
+
+**what does this customer signal tell us about the page, offer, promise, product education, or subscription expectation?**
+
+## Do not chase random novelty
+
+New ideas are cheap.
+
+The Head of CRO should prioritize:
+
+- expanding proven belief shifts
+- improving known offer bottlenecks
+- fixing conversion leaks with evidence
+- turning customer research into page tests
+- lifting AOV/RPV without damaging retention
+
+Random new page formats, gifts, quizzes, or upsells are only valuable if tied to a specific mechanism.
+
+## Do not mistake activity for leverage
+
+Busy work includes:
+
+- untracked page tweaks
+- tests without hypotheses
+- redesigning without customer reason
+- copying competitor surfaces
+- chasing tools
+- long meetings without shipped decisions
+- supplier/ops motion before customer signal exists
+- implementation before variable clarity
+
+The CRO standard is not “things happened.”
+
+The standard is:
+
+**did we learn something useful or make traffic more valuable?**
 
 ---
 
-## AI-native execution needs judgment
+# 4. Head of CRO success scorecard
 
-AI-native does not mean “uses AI tools.”
+## outcome metrics
 
-It means the person can compress the path from idea to working artifact without losing judgment.
+Track these at the funnel/product level where possible:
 
-Bad AI-native work creates generic output faster.
+- RPV
+- AOV
+- CVR, but never alone
+- CPA / ROAS impact
+- first-90-day LTV:CAC
+- subscription take rate
+- monthly subscription value
+- rebill quality
+- post-purchase upsell take rate
+- checkout completion for checkout-only tests
+- profit per visitor / profit per customer where possible
 
-Good AI-native work creates sharper output faster.
+## process metrics
 
-The difference is taste, context, and ability to verify.
+- 1–2 meaningful active tests per week
+- clean test ledger updated weekly
+- every test has hypothesis + exact variable
+- before/after screenshots captured
+- customer research used in test design
+- test results interpreted without false positives
+- designer/dev briefs include success criteria
+- weak links cut or escalated quickly
+- time from idea → live test keeps shrinking
 
-For developers, AI should compress:
+## quality metrics
 
-- implementation speed
-- debugging
-- refactoring
-- integration work
+- no production rollout without proof
+- no duplicated SKU/product chaos unless absolutely required
+- no test where attribution is impossible
+- no “it won” without knowing why
+- no “it lost” without knowing what variable failed
+- no page/design launch without mobile QA
+- no data readback based on one isolated metric
+
+## weekly Head of CRO rhythm
+
+Every week should answer:
+
+1. what did we learn from customers?
+2. what tests went live?
+3. what did each test change exactly?
+4. what moved: RPV, AOV, CVR, sub take rate, CPA, rebill signal?
+5. what is being killed?
+6. what is being compounded?
+7. what is the next highest-leverage test?
+8. what is blocking implementation speed?
+9. who is creating leverage and who is creating drag?
+
+---
+
+# 5. The biggest CRO learnings from the case evidence
+
+## learning 1: proof before production rollout
+
+A change can look obvious and still damage conversion.
+
+Do not roll a major cart, checkout, offer, or PDP change to 100% of traffic without proof.
+
+Controlled exposure beats confidence.
+
+The correct standard:
+
+- test on limited traffic
+- isolate the variable
+- preserve the control
+- define rollback
+- compare meaningful metrics
+- only then scale
+
+## learning 2: “impossible to test” is usually weak thinking
+
+If something matters enough, find a way to isolate it.
+
+Examples of better thinking:
+
+- split by direct page links
+- use page A/page B instead of messy redirect scripts
+- use Meta/ABO/direct-link tests for front-end tests
+- use checkout-only testing tools when checkout is the variable
+- avoid app/tool contamination when source traffic matters
+
+“Not possible” should come with technical proof, alternatives, and risk tradeoffs.
+
+## learning 3: root cause beats reaction
+
+A strong operator asks why repeatedly.
+
+Weak pattern:
+
+metric drops → panic → change something → more confusion
+
+Strong pattern:
+
+metric drops → identify possible variables → isolate likely cause → test/rollback safely → record learning
+
+The Head of CRO must know which variables are live at any moment.
+
+## learning 4: CAC to first-90-day LTV matters more than isolated CVR
+
+For paid acquisition, CVR is only one input.
+
+The real question:
+
+**can the funnel acquire a customer profitably based on what that customer is worth over the first 2–3 months?**
+
+This makes subscription take rate, AOV, rebill quality, cadence, and offer structure central CRO metrics.
+
+## learning 5: customer research must feed page decisions
+
+Use:
+
+- surveys
+- FB comments
+- reviews
+- CS tickets
+- cancellation reasons
+- Clarity recordings
+- heatmaps
+- ad comment patterns
+- support objections
+
+Not as “interesting context.”
+
+As inputs for:
+
+- above-the-fold hierarchy
+- FAQ links
+- proof sections
+- ingredient/mechanism education
+- time-to-result framing
+- offer logic
+- subscription objections
+- comparison blocks
+
+## learning 6: understanding cannot be outsourced
+
+You can outsource execution.
+
+You can outsource research collection.
+
+You can outsource implementation.
+
+You cannot outsource understanding.
+
+The Head of CRO must understand the customer, the economics, the tests, and the consequence chain.
+
+If understanding lives only in agents, contractors, or scattered calls, the system is fragile.
+
+---
+
+# 6. Designer: mission
+
+The designer’s job is not to make pages pretty.
+
+The designer’s job is to turn customer truth, offer logic, and brand direction into a page that makes the customer trust more, understand faster, and choose the higher-value path more naturally.
+
+The designer must think like a funnel architect.
+
+The designer owns visual conversion through:
+
+- hierarchy
+- trust
+- premium feel
+- warmth
+- mechanism visualization
+- proof presentation
+- buy-box clarity
+- mobile decision flow
+- visual consistency
+- product image persuasion
+
+A good designer makes the Head of CRO feel more powerful.
+
+A bad designer makes the Head of CRO explain every commercial and aesthetic decision.
+
+---
+
+# 7. Designer green flags
+
+Strong designer signals:
+
+- shows landing pages, PDPs, buy boxes, bundles, or offer modules
+- has health/wellness/skincare/supplement or trust-heavy DTC examples
+- explains the original input clearly
+- explains what they personally designed
+- explains why the hierarchy works
+- understands visual anchoring and default choice
+- designs mobile-first for paid traffic
+- can balance premium + approachable
+- uses proof, reviews, mechanism, and product imagery strategically
+- creates 2–3 strong variants fast
+- can surprise with taste without breaking conversion logic
+- understands subscription/protocol framing
+- can explain how each section changes belief or reduces risk
+
+The best designer can answer:
+
+**why would the customer believe more after this section?**
+
+---
+
+# 8. Designer red flags
+
+Reject fast if the designer shows:
+
+- generic supplement/dropship pages
+- pretty branding with no offer logic
+- fashion-only or social-graphic portfolio with no conversion work
+- weak spacing/padding/typography discipline
+- too many colors
+- no buy-box examples
+- no bundle/subscription/module examples
+- no mobile decision flow thinking
+- cannot explain hierarchy
+- cannot explain customer psychology
+- talks only about “clean design”
+- needs endless instruction
+- imitates references literally
+- cannot connect design to RPV, AOV, trust, or subscription take rate
+
+A designer who needs constant taste correction is not cheap.
+
+They are expensive because they consume the Head of CRO’s brain.
+
+---
+
+# 9. Designer proof of competence
+
+Portfolio is not enough.
+
+Ask for proof in this format:
+
+1. what were you given?
+2. what did you personally design?
+3. what was the business/conversion goal?
+4. why did you choose this structure?
+5. why did you choose this visual direction?
+6. how did you balance trust and boldness?
+7. what changed because of the work?
+8. what would you improve if optimizing for RPV, not just CVR?
+
+Require a max **3-minute Loom**.
+
+No life story.
+
+No vague “we.”
+
+Input → thinking → output → result.
+
+## designer paid test
+
+Give:
+
+- current Nuora PDP or landing-page context
+- customer avatar notes
+- offer goal
+- 3–5 reference brands
+- target: increase perceived value and subscription/offer take rate
+
+Ask for:
+
+- 2–3 hero directions
+- one offer/buy-box direction
+- one trust/proof section
+- explanation of visual hierarchy
+- mobile version
+
+Pass if:
+
+- variants are fast
+- hierarchy is clear
+- offer feels more valuable
+- trust improves
+- mobile is strong
+- it feels premium but human
+- customer proof is integrated naturally
+- there is no generic supplement feel
+
+Fail if:
+
+- everything has equal visual weight
+- offer tiers are not guided
+- page looks sterile or cheap
+- proof feels pasted in
+- visual direction copies references too closely
+- designer cannot explain why the customer would trust it
+
+---
+
+# 10. Developer: mission
+
+The developer’s job is not to close tickets.
+
+The developer’s job is to turn CRO/design intent into reliable customer-facing implementation fast enough to create data.
+
+The developer must think like a revenue engineer.
+
+They need to understand:
+
+- Shopify theme work
+- CheckoutChamp / checkout flows
+- subscription logic
+- bundles and offer sections
+- sticky ATC
+- buy-box behavior
+- cart/checkout implications
+- tracking events
+- pixels
+- analytics preservation
+- page speed
+- test isolation
+- rollback
+- QA
+- agentic coding workflows
+
+The developer is successful when a clear scoped section can move from intent/design to working implementation in **same day to 24h**.
+
+Slow dev does not just cost dev money.
+
+Slow dev delays learning.
+
+---
+
+# 11. Developer green flags
+
+Strong developer signals:
+
+- shows real Shopify builds, not basic theme tweaks
+- can explain files touched
+- can explain technical tradeoffs simply
+- uses Codex / Claude Code / Cursor / Hermes-style agents with judgment
+- ships scoped work same day or within 24h
+- preserves analytics
+- thinks about rollback before launch
+- tests mobile carefully
+- avoids app bloat unless justified
+- can implement custom offer/buy-box sections
+- understands checkout and subscription impact
+- asks few but high-quality questions
+- sends concise implementation summaries
+- reduces management drag immediately
+
+A good developer’s update sounds like:
+
+- shipped X
+- files touched: A/B/C
+- preserved analytics event Y
+- tested on mobile/desktop
+- risk: Z
+- rollback: revert commit or disable section
+- ready for QA / live
+
+---
+
+# 12. Developer red flags
+
+Reject fast if the developer shows:
+
+- hourly-rinsing mindset
+- vague estimates
+- manual-first workflow
+- no AI-native coding process
+- lots of process, little output
+- cannot explain what they personally did
+- says “not possible” without proof or alternatives
+- treats tracking as someone else’s job
+- uses apps as default instead of clean implementation
+- does not understand rollback
+- mutates live store carelessly
+- cannot move a scoped section within 24h
+- needs every micro-step explained
+- cannot communicate simply
+
+Hardworking is not enough.
+
+The evidence is clear:
+
+**logged hours and saved changes do not equal shipped progress.**
+
+The metric is shipped clean artifact per day, with analytics and rollback intact.
+
+---
+
+# 13. Developer proof of competence
+
+Ask every developer:
+
+1. show 2–3 ecommerce builds you personally implemented
+2. what was the original input?
+3. what did you personally do?
+4. what was the hardest technical detail?
+5. what tools did you use?
+6. how did AI help you ship faster?
+7. how did you QA it?
+8. what tracking or checkout logic was involved?
+9. what was the rollback plan?
+10. how fast did you complete it?
+
+Require a max **3-minute Loom**.
+
+No vague “we.”
+
+## developer paid test
+
+Ask for one production-like Shopify section from Figma/Lovable:
+
+- offer/buy-box with subscription logic
+- mobile-first
+- analytics event preserved
+- no app bloat unless justified
+- clear QA notes
+- clear rollback plan
+- files touched summary
+- same-day or 24h turnaround
+
+Pass if:
+
+- ships fast
+- implementation matches design
+- analytics preserved
+- rollback clear
+- mobile clean
+- no bloated app dependency
+- communication concise
+- edge cases caught without prompting
+
+Fail if:
+
+- asks for open-ended hourly work
+- needs too much clarification
+- ignores tracking
+- cannot explain files touched
+- no rollback plan
+- no agentic workflow
+- sends screenshots instead of working artifact
+
+---
+
+# 14. Agentic engineering standard
+
+Agentic engineering is a requirement because Nuora’s bottleneck is learning speed.
+
+But AI-native does not mean “uses AI tools.”
+
+It means:
+
+**can turn intent into verified working output faster without losing judgment.**
+
+Bad AI-native work:
+
+- prompt dumping
+- generic output
+- unverified code
+- hallucinated implementation
+- broken tracking
+- no QA
+- no ownership
+
+Good AI-native work:
+
+- clear decomposition
+- scoped tasks
+- fast prototype
+- verified implementation
+- tests/QA
+- rollback plan
+- concise summary
+- reusable patterns
+
+## where agents should be used
+
+Use agents for:
+
+- Figma/Lovable → Shopify section build
+- variant generation
+- code refactors
 - QA checklists
-- small internal tools
-- Shopify section builds
+- tracking audit
+- speed/performance cleanup
+- screenshot comparisons
+- test ledger updates
+- documentation from shipped work
+- internal tools
+- data extraction from transcripts, Discord, calls, reviews
+- candidate proof-of-work analysis
 
-For designers, AI should compress:
-
-- exploration
-- moodboard direction
-- visual alternatives
-- asset generation
-- prototyping
-- iteration speed
-
-But AI should not replace:
+Do not use agents to replace:
 
 - customer judgment
-- commercial hierarchy
-- trust calibration
-- mechanism clarity
-- QA
-- taste
+- offer strategy
+- visual taste
+- final QA
+- decision ownership
+- legal/medical claim review
+- production responsibility
 
-The hidden metric:
+## agentic workflow for dev
 
-**does this person make the CRO owner more powerful or more drained?**
+1. define scope in one paragraph
+2. define acceptance criteria
+3. ask agent to inspect existing code/theme first
+4. ask for implementation plan
+5. execute in branch/duplicate theme where possible
+6. run local/static checks where available
+7. verify visually/mobile
+8. preserve analytics
+9. write rollback plan
+10. summarize files touched and risks
+
+If a developer cannot run this workflow, they are not AI-native enough for the pod.
 
 ---
 
-## Prioritization is determined by the score
+# 15. The operating cadence
 
-Activity is not progress.
+## weekly CRO pod meeting
 
-Effort is not impact.
+Agenda:
 
-A task matters if it moves or protects one of the core business levers:
+1. top business constraint this week
+2. customer insight discovered
+3. tests live now
+4. tests launched last week
+5. results and readback
+6. offer/page/creative mismatch spotted
+7. next 1–2 tests
+8. designer blockers
+9. developer blockers
+10. decisions needed from Nick
 
-- customers acquired
+Rule:
+
+No meeting should end without:
+
+- owner
+- test
+- deadline
+- expected metric movement
+- next checkpoint
+
+## daily async update format
+
+Head of CRO:
+
+- live tests
+- readback
+- next decision
+- blockers
+
+Designer:
+
+- sections delivered
+- variants delivered
+- open questions
+- next delivery time
+
+Developer:
+
+- shipped artifact
+- files touched
+- QA done
+- risk/rollback
+- next delivery time
+
+## test ledger fields
+
+- test ID
+- date launched
+- owner
+- page/funnel
+- traffic source
+- control URL
+- variant URL
+- hypothesis
+- exact variable
+- screenshots
+- analytics source
+- sample size
 - CVR
 - AOV
 - RPV
+- CPA
 - subscription take rate
-- LTV
-- profit
-- speed of learning
-- reduced operational drag
-
-A strong operator can explain why this task, now, is the highest-leverage use of attention.
-
-Weak prioritization sounds productive but needs somebody else to translate it into business value.
-
-Strong prioritization is obvious from the score.
+- rebill/LTV note
+- decision
+- next action
 
 ---
 
-## Strong proof of work
+# 16. Bullshit filters
 
-For design and development, portfolios are not enough.
+These are time-wasters:
 
-The useful proof is:
-
-- what were you given?
-- what did you personally do?
-- what did you decide?
-- why did you choose this direction?
-- how long did it take?
-- what tradeoffs did you make?
-- what changed because of your work?
-- what would you improve if optimizing for RPV, not just CVR?
-
-A useful proof-of-work video can be short.
-
-Three minutes is enough if the person is sharp.
-
-The best format:
-
-1. input
-2. thinking
-3. output
-4. result or learning
-
-People who cannot explain this cleanly usually create management drag later.
+- page redesigns without a customer mechanism
+- changes without before/after screenshots
+- “testing” without traffic-source clarity
+- offer changes judged only by CVR
+- subscription framing treated as a discount toggle
+- designers who only talk aesthetics
+- developers who only talk hours
+- AI use without verification
+- competitor copying without extracting principle
+- meetings that do not end in shipped decisions
+- supplier/ops motion before customer signal
+- building dashboards before defining decision use
+- giving people upside without a scorecard
+- retaining people who create hidden cognitive drag
 
 ---
 
-## What the evidence keeps repeating
+# 17. What “good” looks like
 
-Across messages, calls, transcripts, and external patterns, the same operating truth repeats:
+The machine is working when:
 
-CRO leverage does not come from more ideas.
+- the Head of CRO has a clear weekly test roadmap
+- designer turns strategy into high-trust sections without babysitting
+- developer ships scoped work same day/24h with QA and rollback
+- every test has a ledger entry
+- customer research changes page hierarchy
+- offer tests measure RPV/AOV/subscription, not just CVR
+- winning angles are expanded before chasing novelty
+- agents compress build/research time
+- Nick is asked for fewer low-level decisions
+- the business learns faster every week
 
-It comes from converting the right ideas into clean tests faster than competitors can learn.
+The strongest version of this pod creates a compounding loop:
 
-That requires:
+**customer truth → sharper offer → better page → cleaner test → faster build → real data → stored learning → better next test.**
 
-- customer mechanism before tactic
-- offer architecture before page decoration
-- trust design before aesthetic preference
-- RPV before isolated CVR
-- subscription continuity before discount framing
-- controlled tests before broad implementation
-- experiment memory before scattered chat
-- AI-native speed with human judgment
-- implementation pod that reduces cognitive load
+That is the source of truth.
 
-The failure pattern is:
+Not “hire a designer.”
 
-**real problem → fast activity → premature implementation → unclear variable → senior reframe → partial correction → repeated pattern.**
+Not “hire a developer.”
 
-The winning pattern is:
+Not “make better pages.”
 
-**real problem → customer/root-cause mechanism → smallest safe test → isolated variable → controlled launch → clean record → score-based decision → compounding learning.**
-
----
-
-## Final standard
-
-The CRO engine is healthy when every major idea can move through this loop:
-
-1. customer truth identified
-2. economic lever selected
-3. offer/design hypothesis formed
-4. implementation scope reduced
-5. variable isolated
-6. test shipped fast
-7. data captured cleanly
-8. result interpreted correctly
-9. learning stored permanently
-10. next test becomes sharper
-
-That is the machine.
-
-Not a page.
-
-Not a role.
-
-Not a design file.
-
-A compounding system for turning customer insight into more valuable traffic, stronger subscriptions, better retention, and faster scale.
+Build the implementation machine that makes every high-intent idea become a clean test fast.

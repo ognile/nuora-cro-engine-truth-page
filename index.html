@@ -3,490 +3,839 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nuora CRO Engine Truth Page</title>
-<meta name="description" content="Evidence-grounded Nuora CRO engine truth page: offer architecture, subscription economics, trust design, testing discipline, and fast implementation.">
+<title>Nuora CRO Leverage Source of Truth</title>
+<meta name="description" content="Evidence-grounded operating manual for Nuora Head of CRO, designer, developer, scorecards, paid tests, and agentic engineering leverage.">
 <style>
-:root { --bg:#f7f2ea; --paper:#fffaf1; --ink:#17130d; --muted:#6e6255; --line:#ded1bf; --accent:#8b3f22; --accent2:#214c3a; --soft:#efe4d2; --shadow:0 22px 70px rgba(55,38,22,.12); }
-*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 18% 0%,rgba(139,63,34,.14),transparent 34%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65} a{color:inherit} .shell{display:grid;grid-template-columns:285px minmax(0,1fr);min-height:100vh} aside{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:28px 22px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(18px);overflow:auto} .mark{font:800 12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)} .aside-title{font-size:20px;font-weight:850;margin:10px 0 18px;letter-spacing:-.03em} nav a{display:block;text-decoration:none;color:var(--muted);padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 50%,transparent);font-size:13px} nav a:hover{color:var(--ink)} .side-actions{display:grid;gap:10px;margin-top:22px} .btn,button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:11px 14px;font-weight:750;text-decoration:none;cursor:pointer} main{padding:42px clamp(22px,5vw,72px) 90px;max-width:1180px} .hero{padding:52px clamp(24px,5vw,62px);background:linear-gradient(135deg,color-mix(in srgb,var(--paper) 94%,transparent),color-mix(in srgb,var(--soft) 86%,transparent));border:1px solid var(--line);border-radius:34px;box-shadow:var(--shadow);margin-bottom:34px} h1{font-size:clamp(42px,7vw,82px);line-height:.92;letter-spacing:-.07em;margin:14px 0 18px} .lede{font-size:clamp(18px,2.1vw,24px);max-width:870px;color:var(--muted)} .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px} .chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 11px;color:var(--muted);font-size:13px;font-weight:700} article{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,46px);box-shadow:var(--shadow)} h2{font-size:clamp(30px,4vw,54px);line-height:1;letter-spacing:-.05em;margin:54px 0 18px} h3{font-size:26px;letter-spacing:-.04em;margin:34px 0 12px} p,li{font-size:18px} p{max-width:880px} ul,ol{padding-left:24px;max-width:860px} li{margin:7px 0} strong{color:var(--accent)} code{background:var(--soft);padding:.14em .35em;border-radius:6px} hr{border:0;border-top:1px solid var(--line);margin:44px 0} .content h1:first-child{display:none} .content h2{border-top:1px solid var(--line);padding-top:42px} .content h2:first-of-type{border-top:0} blockquote{border-left:4px solid var(--accent);padding-left:18px;color:var(--muted)} @media(max-width:900px){.shell{display:block} aside{position:relative;height:auto} main{padding:24px 16px 70px} .hero{border-radius:24px} article{border-radius:22px} }
+:root {--bg:#f7f2ea;--paper:#fffaf1;--ink:#17130d;--muted:#6e6255;--line:#ded1bf;--accent:#8b3f22;--soft:#efe4d2;--shadow:0 22px 70px rgba(55,38,22,.12)}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 18% 0%,rgba(139,63,34,.15),transparent 34%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.68} a{color:inherit} .shell{display:grid;grid-template-columns:295px minmax(0,1fr);min-height:100vh} aside{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:28px 22px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(18px);overflow:auto} .mark{font:800 12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)} .aside-title{font-size:20px;font-weight:850;margin:10px 0 18px;letter-spacing:-.03em} nav a{display:block;text-decoration:none;color:var(--muted);padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 50%,transparent);font-size:13px} nav a:hover{color:var(--ink)} .side-actions{display:grid;gap:10px;margin-top:22px} .btn,button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:11px 14px;font-weight:750;text-decoration:none;cursor:pointer} main{padding:42px clamp(22px,5vw,72px) 90px;max-width:1220px} .hero{padding:52px clamp(24px,5vw,62px);background:linear-gradient(135deg,color-mix(in srgb,var(--paper) 94%,transparent),color-mix(in srgb,var(--soft) 86%,transparent));border:1px solid var(--line);border-radius:34px;box-shadow:var(--shadow);margin-bottom:34px} h1{font-size:clamp(42px,7vw,82px);line-height:.92;letter-spacing:-.07em;margin:14px 0 18px} .lede{font-size:clamp(18px,2.1vw,24px);max-width:900px;color:var(--muted)} .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px} .chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 11px;color:var(--muted);font-size:13px;font-weight:700} article{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,46px);box-shadow:var(--shadow)} h2{font-size:clamp(30px,4vw,54px);line-height:1;letter-spacing:-.05em;margin:54px 0 18px} h3{font-size:26px;letter-spacing:-.04em;margin:34px 0 12px} p,li{font-size:18px} p{max-width:900px} ul,ol{padding-left:24px;max-width:880px} li{margin:7px 0} strong{color:var(--accent)} code{background:var(--soft);padding:.14em .35em;border-radius:6px} hr{border:0;border-top:1px solid var(--line);margin:44px 0} .content h1:first-child{display:none} .content h2{border-top:1px solid var(--line);padding-top:42px} .content h2:first-of-type{border-top:0} @media(max-width:900px){.shell{display:block} aside{position:relative;height:auto} main{padding:24px 16px 70px} .hero{border-radius:24px} article{border-radius:22px}}
 </style>
 </head>
 <body>
 <div class="shell">
 <aside>
-  <div class="mark">truth page</div>
-  <div class="aside-title">Nuora CRO Engine</div>
-  <nav><a href="#core-operating-truth">Core operating truth</a>
-<a href="#evidence-base">Evidence base</a>
-<a href="#the-cro-engine-is-a-revenue-system-not-a-design-project">The CRO engine is a revenue system, not a design project</a>
-<a href="#offer-architecture-is-the-business-model">Offer architecture is the business model</a>
-<a href="#subscription-must-feel-like-continuity-not-a-billing-trap">Subscription must feel like continuity, not a billing trap</a>
-<a href="#bundles-should-be-protocols-not-discounts">Bundles should be protocols, not discounts</a>
-<a href="#taste-is-a-conversion-variable">Taste is a conversion variable</a>
-<a href="#customer-mechanism-comes-before-tactic">Customer mechanism comes before tactic</a>
-<a href="#do-not-test-two-giant-levers-at-once">Do not test two giant levers at once</a>
-<a href="#speed-is-only-leverage-when-the-test-is-safe">Speed is only leverage when the test is safe</a>
-<a href="#a-test-without-memory-is-wasted-intelligence">A test without memory is wasted intelligence</a>
-<a href="#implementation-pod-truth">Implementation pod truth</a>
-<a href="#ai-native-execution-needs-judgment">AI-native execution needs judgment</a>
-<a href="#prioritization-is-determined-by-the-score">Prioritization is determined by the score</a>
-<a href="#strong-proof-of-work">Strong proof of work</a>
-<a href="#what-the-evidence-keeps-repeating">What the evidence keeps repeating</a>
-<a href="#final-standard">Final standard</a></nav>
-  <div class="side-actions"><a class="btn" href="truth.md">open raw markdown</a><button onclick="navigator.clipboard.writeText(location.href);this.textContent='copied'">copy link</button></div>
+  <div class="mark">source of truth</div>
+  <div class="aside-title">Nuora CRO Leverage</div>
+  <nav><a href="#what-this-document-is">What this document is</a>
+<a href="#1-the-core-machine">1. The core machine</a>
+<a href="#2-head-of-cro-real-mission">2. Head of CRO: real mission</a>
+<a href="#head-of-cro-focus-areas">Head of CRO focus areas</a>
+<a href="#3-head-of-cro-what-not-to-focus-on">3. Head of CRO: what not to focus on</a>
+<a href="#do-not-focus-on-pure-aesthetic-execution">Do not focus on pure aesthetic execution</a>
+<a href="#do-not-become-the-developer-s-project-manager">Do not become the developer’s project manager</a>
+<a href="#do-not-over-index-on-ops-and-cx-unless-it-affects-front-end-efficiency">Do not over-index on ops and CX unless it affects front-end efficiency</a>
+<a href="#do-not-chase-random-novelty">Do not chase random novelty</a>
+<a href="#do-not-mistake-activity-for-leverage">Do not mistake activity for leverage</a>
+<a href="#4-head-of-cro-success-scorecard">4. Head of CRO success scorecard</a>
+<a href="#outcome-metrics">outcome metrics</a>
+<a href="#process-metrics">process metrics</a>
+<a href="#quality-metrics">quality metrics</a>
+<a href="#weekly-head-of-cro-rhythm">weekly Head of CRO rhythm</a>
+<a href="#5-the-biggest-cro-learnings-from-the-case-evidence">5. The biggest CRO learnings from the case evidence</a>
+<a href="#learning-1-proof-before-production-rollout">learning 1: proof before production rollout</a>
+<a href="#learning-2-impossible-to-test-is-usually-weak-thinking">learning 2: “impossible to test” is usually weak thinking</a>
+<a href="#learning-3-root-cause-beats-reaction">learning 3: root cause beats reaction</a>
+<a href="#learning-4-cac-to-first-90-day-ltv-matters-more-than-isolated-cvr">learning 4: CAC to first-90-day LTV matters more than isolated CVR</a>
+<a href="#learning-5-customer-research-must-feed-page-decisions">learning 5: customer research must feed page decisions</a>
+<a href="#learning-6-understanding-cannot-be-outsourced">learning 6: understanding cannot be outsourced</a>
+<a href="#6-designer-mission">6. Designer: mission</a>
+<a href="#7-designer-green-flags">7. Designer green flags</a>
+<a href="#8-designer-red-flags">8. Designer red flags</a>
+<a href="#9-designer-proof-of-competence">9. Designer proof of competence</a>
+<a href="#designer-paid-test">designer paid test</a>
+<a href="#10-developer-mission">10. Developer: mission</a>
+<a href="#11-developer-green-flags">11. Developer green flags</a>
+<a href="#12-developer-red-flags">12. Developer red flags</a>
+<a href="#13-developer-proof-of-competence">13. Developer proof of competence</a>
+<a href="#developer-paid-test">developer paid test</a>
+<a href="#14-agentic-engineering-standard">14. Agentic engineering standard</a>
+<a href="#where-agents-should-be-used">where agents should be used</a>
+<a href="#agentic-workflow-for-dev">agentic workflow for dev</a>
+<a href="#15-the-operating-cadence">15. The operating cadence</a>
+<a href="#weekly-cro-pod-meeting">weekly CRO pod meeting</a>
+<a href="#daily-async-update-format">daily async update format</a>
+<a href="#test-ledger-fields">test ledger fields</a>
+<a href="#16-bullshit-filters">16. Bullshit filters</a>
+<a href="#17-what-good-looks-like">17. What “good” looks like</a></nav>
+  <div class="side-actions"><a class="btn" href="truth.md">open raw markdown</a><a class="btn" href="truth.v3.md">open v3 backup</a><button onclick="navigator.clipboard.writeText(location.href);this.textContent='copied'">copy link</button></div>
 </aside>
 <main>
 <header class="hero">
-  <div class="mark">evidence-grounded operating truth</div>
-  <h1>cro is a commercial system.</h1>
-  <p class="lede">A standalone memo on offer architecture, subscription economics, trust design, clean testing, and fast implementation.</p>
-  <div class="chips"><span class="chip">6,776 Discord messages</span><span class="chip">54 calls scanned</span><span class="chip">24 transcripts</span><span class="chip">260 pattern posts/articles</span><span class="chip">truth.md canonical</span></div>
+  <div class="mark">evidence-grounded leverage manual</div>
+  <h1>head of cro, designer, developer. what actually matters.</h1>
+  <p class="lede">A source of truth for focus, non-focus, scorecards, proof of competence, red flags, green flags, operating cadence, and agentic engineering leverage.</p>
+  <div class="chips"><span class="chip">6,776 Discord messages</span><span class="chip">54 calls scanned</span><span class="chip">18 priority calls</span><span class="chip">24 transcripts</span><span class="chip">role scorecards</span></div>
 </header>
-<article class="content">
-<h1 id="nuora-cro-engine-truth-page">Nuora CRO Engine Truth Page</h1>
-<h2 id="core-operating-truth">Core operating truth</h2>
-<p>CRO is not page polishing.</p>
-<p>CRO is the commercial system that turns customer understanding into higher revenue per visitor, stronger subscription economics, faster learning, and cleaner scale.</p>
-<p>The engine works only when four things compound together:</p>
-<ol>
-<li>customer mechanism</li>
-<li>offer architecture</li>
-<li>high-trust design</li>
-<li>fast, safe implementation</li>
-</ol>
-<p>If one layer is weak, the whole system leaks.</p>
-<p>A strong CRO engine does not ask, “what can we change?”</p>
-<p>It asks:</p>
-<p><strong>what customer belief, friction, value perception, or economic bottleneck can we test fastest with clean data and minimal operational drag?</strong></p>
-<hr>
-<h2 id="evidence-base">Evidence base</h2>
-<p>This memo is grounded in a multi-source operating review:</p>
+<article class="content"><h1 id="nuora-cro-leverage-source-of-truth">Nuora CRO Leverage Source of Truth</h1>
+<h2 id="what-this-document-is">What this document is</h2>
+<p>This is the operating manual for turning Nuora’s CRO engine into leverage.</p>
+<p>After reading this, the goal is simple:</p>
 <ul>
-<li><strong>Discord L60D performance corpus:</strong> 6,776 exported Discord messages across 346 threads/channels.</li>
-<li><strong>Primary operator-authored subset:</strong> 2,239 messages.</li>
-<li><strong>Discord scope:</strong> <code>cro-chat</code>, <code>team-chat</code>, <code>ads-chat-ollie</code>, <code>cro-inspo</code>, <code>ads-inspo</code>, <code>lucky-ops</code>, plus active and archived threads.</li>
-<li><strong>L60D evidence ledger:</strong> 24 dated incident rows with source, participants, direct quotes, consequence, confidence, and inclusion decision.</li>
-<li><strong>Fathom call scan:</strong> 54 calls fetched in the last-60-days window.</li>
-<li><strong>Fathom shortlist:</strong> 18 priority calls, 15 A-priority and 3 B-priority, totaling 1,369 shortlisted minutes.</li>
-<li><strong>Transcript library:</strong> 24 local transcript files, 2.1MB total.</li>
-<li><strong>CRO / core-team call cluster:</strong> repeated calls involving CRO strategy, offer structure, PDP direction, implementation bottlenecks, checkout/cart testing, and team operating cadence.</li>
-<li><strong>External pattern corpus:</strong> 260 DTC CRO / offer / design posts, including long-form posts and articles.</li>
-<li><strong>Role / implementation context:</strong> full uploaded context on designer and developer bottlenecks, including a call transcript and specific examples of desired proof-of-work.</li>
+<li>know exactly what the Head of CRO should focus on</li>
+<li>know what the Head of CRO should not touch</li>
+<li>know what defines success</li>
+<li>know what wastes time</li>
+<li>know what the designer must prove before getting trust</li>
+<li>know what the developer must prove before getting trust</li>
+<li>know how agentic engineering should compress the whole loop</li>
+<li>know how to structure scorecards, paid tests, and weekly operating cadence</li>
 </ul>
-<p>The evidence was used for principles, not names.</p>
-<p>People and calls are useful only where they reveal repeatable operating truth.</p>
+<p>This is not a theory doc.</p>
+<p>It is distilled from the evidence pool:</p>
+<ul>
+<li><strong>6,776 Discord messages</strong> across <strong>346 threads/channels</strong></li>
+<li><strong>2,239 primary operator-authored Discord messages</strong></li>
+<li><strong>24 dated evidence-ledger rows</strong> with source, quote, consequence, and confidence</li>
+<li><strong>54 last-60-days Fathom calls scanned</strong></li>
+<li><strong>18 priority calls shortlisted</strong></li>
+<li><strong>1,369 priority-call minutes</strong></li>
+<li><strong>24 local transcript files</strong>, roughly <strong>2.1MB</strong></li>
+<li><strong>260 DTC CRO / offer / design pattern posts/articles</strong></li>
+<li>internal hiring and role-context files for the Head of CRO, designer, and developer pod</li>
+</ul>
+<p>The evidence says one thing clearly:</p>
+<p><strong>Nuora does not need more ideas. Nuora needs a machine that turns the right ideas into clean customer-facing tests fast, with taste, clean data, and low cognitive drag.</strong></p>
 <hr>
-<h2 id="the-cro-engine-is-a-revenue-system-not-a-design-project">The CRO engine is a revenue system, not a design project</h2>
-<p>The front-end funnel decides more than conversion rate.</p>
-<p>It shapes:</p>
+<h1 id="1-the-core-machine">1. The core machine</h1>
+<p>Nuora’s CRO engine has four layers:</p>
+<ol>
+<li><strong>Commercial strategy</strong>: customer truth, avatar, belief shift, offer, AOV, RPV, subscription economics, LTV/CAC.</li>
+<li><strong>Page and funnel architecture</strong>: PDP, LP, quiz, advertorial, offer block, buy box, cart, checkout, post-purchase.</li>
+<li><strong>Taste and trust execution</strong>: hierarchy, typography, product imagery, proof, warmth, premium feel, mobile decision flow.</li>
+<li><strong>Fast technical implementation</strong>: Shopify/CheckoutChamp, tracking, A/B testing, rollback, page speed, analytics preservation.</li>
+</ol>
+<p>The Head of CRO owns the machine.</p>
+<p>The designer and developer are the implementation pod.</p>
+<p>The implementation pod exists to make the Head of CRO more powerful, not more busy.</p>
+<p>If the Head of CRO has to become the designer’s taste brain or the developer’s project manager, the pod is failing.</p>
+<hr>
+<h1 id="2-head-of-cro-real-mission">2. Head of CRO: real mission</h1>
+<p>The Head of CRO owns front-end commercial efficiency.</p>
+<p>Not “page tweaks.”</p>
+<p>Not “copy.”</p>
+<p>Not “nice landing pages.”</p>
+<p>The role owns the chain:</p>
+<p><strong>ad promise → customer belief → page structure → offer architecture → subscription frame → checkout path → post-purchase economics → learning loop.</strong></p>
+<p>The Head of CRO should be able to answer:</p>
+<ul>
+<li>what customer belief is blocking purchase?</li>
+<li>what offer structure makes the higher-value choice logical?</li>
+<li>what should the page make the customer understand before the buy box?</li>
+<li>what should be above the fold?</li>
+<li>what proof is missing?</li>
+<li>what is the smallest clean test?</li>
+<li>what metric should move?</li>
+<li>what result would make us scale, cut, or iterate?</li>
+<li>what learning must be stored so the next test is sharper?</li>
+</ul>
+<h2 id="head-of-cro-focus-areas">Head of CRO focus areas</h2>
+<h3 id="1-offer-architecture">1. offer architecture</h3>
+<p>The offer is the business model.</p>
+<p>The Head of CRO should focus heavily on:</p>
 <ul>
 <li>AOV</li>
 <li>RPV</li>
 <li>subscription take rate</li>
-<li>rebill quality</li>
-<li>LTV</li>
-<li>CAC tolerance</li>
-<li>customer trust</li>
-<li>ability to scale paid traffic</li>
+<li>first-90-day LTV:CAC</li>
+<li>monthly subscription value</li>
+<li>bundle/protocol framing</li>
+<li>premium-tier anchoring</li>
+<li>buy-box hierarchy</li>
+<li>trial vs core vs serious-buyer path</li>
+<li>post-purchase upsell quality</li>
+<li>cadence logic, especially 30/28-day or 90-day protocols</li>
 </ul>
-<p>A PDP, landing page, offer block, checkout path, quiz, post-purchase flow, and subscription frame should not be judged separately. They are one commercial system.</p>
-<p>A page can look better and still make the business worse.</p>
-<p>A page can convert lower and still make the business more money if AOV and revenue per visitor rise enough.</p>
-<p>Example from the source principles:</p>
+<p>The Head of CRO should not treat the offer as a UI module.</p>
+<p>The offer decides whether paid traffic can scale profitably.</p>
+<h3 id="2-customer-mechanism">2. customer mechanism</h3>
+<p>Every major test must connect to a customer mechanism:</p>
 <ul>
-<li>CVR drops from <strong>2.4% to 2.1%</strong></li>
-<li>AOV rises from <strong>£42 to £68</strong></li>
-<li>RPV moves from roughly <strong>£1.01 to £1.43</strong></li>
-<li>revenue per visitor increases by roughly <strong>41%</strong></li>
+<li>belief shift</li>
+<li>objection removal</li>
+<li>trust gap</li>
+<li>routine creation</li>
+<li>identity upgrade</li>
+<li>perceived value increase</li>
+<li>perceived risk reduction</li>
+<li>timeframe clarity</li>
+<li>proof requirement</li>
 </ul>
-<p>So the correct question is not only:</p>
-<p>“did conversion rate go up?”</p>
-<p>The better question is:</p>
-<p><strong>did this visitor become worth more without damaging future retention or customer quality?</strong></p>
-<hr>
-<h2 id="offer-architecture-is-the-business-model">Offer architecture is the business model</h2>
-<p>The offer is not a buy box.</p>
-<p>The offer determines what the customer believes the product is worth, how seriously they commit, how much cash comes in upfront, and whether the subscription model can survive paid traffic.</p>
-<p>Weak offer framing says:</p>
+<p>If there is no mechanism, it is not a CRO test. It is a random change.</p>
+<h3 id="3-above-the-fold-and-offer-framing">3. above-the-fold and offer framing</h3>
+<p>The highest-leverage page zones are:</p>
 <ul>
-<li>buy 3 and save</li>
-<li>bundle and save</li>
-<li>subscribe and save</li>
-<li>one-time or subscription</li>
+<li>above the fold</li>
+<li>hero promise</li>
+<li>proof near the first decision</li>
+<li>offer/buy-box structure</li>
+<li>subscription/default choice framing</li>
+<li>CTA language</li>
+<li>review/proof density</li>
+<li>comparison and mechanism sections</li>
 </ul>
-<p>Strong offer framing says:</p>
+<p>The Head of CRO should not spend equal attention across every page section.</p>
+<p>Not all pixels are equal.</p>
+<h3 id="4-test-design-and-data-quality">4. test design and data quality</h3>
+<p>The Head of CRO owns clean learning.</p>
+<p>A test must define:</p>
 <ul>
-<li>this is the complete protocol</li>
-<li>this is the realistic transformation window</li>
-<li>this is why the full supply matters</li>
-<li>this is how consistency protects the result</li>
-<li>this is the obvious path if you are serious</li>
+<li>hypothesis</li>
+<li>exact variable</li>
+<li>control</li>
+<li>variant</li>
+<li>traffic source</li>
+<li>measurement method</li>
+<li>primary metric</li>
+<li>secondary metrics</li>
+<li>success threshold</li>
+<li>decision rule</li>
+<li>rollback rule</li>
 </ul>
-<p>A strong offer gives the customer multiple logical ways to spend more than they originally planned.</p>
-<p>The basic ladder:</p>
-<ol>
-<li><strong>Entry option:</strong> lowest-friction trial.</li>
-<li><strong>Core option:</strong> the sensible default.</li>
-<li><strong>Premium option:</strong> serious-buyer protocol.</li>
-</ol>
-<p>The premium tier does not need huge volume to matter. Even a <strong>5% premium-tier take rate</strong> can raise AOV and anchor the whole page upward.</p>
-<p>Without a premium tier, the middle tier becomes the ceiling.</p>
-<p>With a strong premium tier, the middle tier feels reasonable.</p>
-<p>Example architecture:</p>
-<ul>
-<li><strong>£40</strong> one-month starter</li>
-<li><strong>£99</strong> three-month transformation</li>
-<li><strong>£175</strong> six-month protocol with added value</li>
-</ul>
-<p>The point is not the exact numbers.</p>
-<p>The point is the frame:</p>
-<p><strong>the customer should not be choosing between cheap and expensive. she should be choosing how seriously she wants the result.</strong></p>
-<hr>
-<h2 id="subscription-must-feel-like-continuity-not-a-billing-trap">Subscription must feel like continuity, not a billing trap</h2>
-<p>“Subscribe and save 10–20%” is weak because it makes the customer think about billing risk.</p>
-<p>The customer starts asking:</p>
-<ul>
-<li>what if I forget to cancel?</li>
-<li>what if I do not like it?</li>
-<li>what if I do not need it again?</li>
-<li>why am I committing before I trust this?</li>
-</ul>
-<p>A stronger subscription frame is built around continuity of outcome.</p>
-<p>The customer should feel:</p>
-<ul>
-<li>I do not want to run out</li>
-<li>this needs consistency</li>
-<li>the result takes time</li>
-<li>this is part of my routine now</li>
-<li>the longer protocol is more serious</li>
-<li>the subscription protects my progress</li>
-</ul>
-<p>For supplements, the realistic visible-result window is often <strong>60–90 days</strong>.</p>
-<p>For skincare, <strong>28–90 days</strong>.</p>
-<p>For fitness, <strong>30–60 days</strong>.</p>
-<p>For hair care, <strong>60–90 days</strong>.</p>
-<p>A 90-day frame is powerful because it is long enough to feel real and short enough to feel doable.</p>
-<p>The subscription should not be hidden inside the product selector.</p>
-<p>It should be connected to:</p>
-<ul>
-<li>the mechanism</li>
-<li>the time-to-result</li>
-<li>the routine</li>
-<li>the risk of stopping too early</li>
-<li>the identity the customer wants to maintain</li>
-</ul>
-<p>For Nuora-style economics, the target is not just “more subscribers.”</p>
-<p>The better target is <strong>higher-quality monthly subscription value</strong>, ideally trending toward <strong>$50+ monthly value across the store</strong> where possible.</p>
-<p>If monthly value and rebill quality improve, CAC tolerance expands.</p>
-<p>That can make <strong>$60, $100, or higher CAC</strong> workable in ways a weak offer cannot support.</p>
-<hr>
-<h2 id="bundles-should-be-protocols-not-discounts">Bundles should be protocols, not discounts</h2>
-<p>A bundle is weak when it is just more units at a lower price.</p>
-<p>A bundle is strong when it solves a full sequence of the customer’s problem.</p>
-<p>Weak language:</p>
-<ul>
-<li>buy more, save more</li>
-<li>3-pack</li>
-<li>stock up</li>
-<li>bundle and save</li>
-</ul>
-<p>Strong language:</p>
-<ul>
-<li>90-day transformation</li>
-<li>complete gut protocol</li>
-<li>full replenishment system</li>
-<li>3-step routine</li>
-<li>reset phase + consistency phase</li>
-</ul>
-<p>The discount comes last.</p>
-<p>The outcome comes first.</p>
-<p>The correct order:</p>
-<ol>
-<li>result</li>
-<li>timeframe</li>
-<li>mechanism</li>
-<li>why the full supply matters</li>
-<li>then savings</li>
-</ol>
-<p>Source pattern range:</p>
-<ul>
-<li>subscription/bundle framing lifts often sit around <strong>25–35% AOV lift</strong></li>
-<li>cited average lift: <strong>31%</strong></li>
-<li>cited range: <strong>18–47%</strong></li>
-</ul>
-<p>The exact lift is not the point.</p>
-<p>The principle is:</p>
-<p><strong>customers spend more when the higher spend feels like the complete solution, not the upsell.</strong></p>
-<hr>
-<h2 id="taste-is-a-conversion-variable">Taste is a conversion variable</h2>
-<p>Design is not decoration.</p>
-<p>Design changes trust, perceived value, comprehension speed, and buying confidence.</p>
-<p>Cold traffic decides fast.</p>
-<p>The source corpus preserves several useful public benchmarks:</p>
-<ul>
-<li><strong>94%</strong> of first impressions are design-related.</li>
-<li><strong>75%</strong> of consumers judge company credibility from website design.</li>
-<li>brand impressions form in roughly <strong>7 seconds</strong> or less.</li>
-<li><strong>38%</strong> of people stop engaging if layout or content is unattractive.</li>
-</ul>
-<p>For a health brand, the design lane is narrow.</p>
-<p>It must be:</p>
-<ul>
-<li>premium, but not cold</li>
-<li>scientific, but not sterile</li>
-<li>warm, but not cheap</li>
-<li>simple, but not basic</li>
-<li>trustworthy, but not boring</li>
-</ul>
-<p>Bad design is not just ugly.</p>
-<p>Bad design makes the offer feel riskier, cheaper, less legitimate, or harder to understand.</p>
-<p>Strong design controls:</p>
-<ul>
-<li>what the customer sees first</li>
-<li>what feels safe</li>
-<li>what feels premium</li>
-<li>what option feels default</li>
-<li>what result feels believable</li>
-<li>what mechanism feels real</li>
-<li>what action feels obvious</li>
-</ul>
-<p>Product images are part of the funnel.</p>
-<p>They should educate, build belief, show mechanism, handle objections, create trust, and reinforce the offer logic.</p>
-<p>If images only show the bottle, they are underused.</p>
-<hr>
-<h2 id="customer-mechanism-comes-before-tactic">Customer mechanism comes before tactic</h2>
-<p>The evidence repeatedly shows the same mistake pattern:</p>
-<p>idea → execution → stakeholder motion → unclear variable → senior reframe → partial correction</p>
-<p>The stronger pattern is:</p>
-<p>problem → customer mechanism → smallest safe test → isolated variable → controlled launch → clean record → decision</p>
-<p>Before choosing a tactic, answer:</p>
-<ul>
-<li>what belief are we changing?</li>
-<li>what objection are we reducing?</li>
-<li>what friction are we removing?</li>
-<li>what value perception are we increasing?</li>
-<li>what routine are we making feel natural?</li>
-<li>what metric should move if this is true?</li>
-</ul>
-<p>A gift, cart, bundle, quiz, image, headline, or subscription block is only useful if it changes a specific customer mechanism.</p>
-<p>If the mechanism is unclear, implementation is premature.</p>
-<hr>
-<h2 id="do-not-test-two-giant-levers-at-once">Do not test two giant levers at once</h2>
-<p>A test is only useful if the team can explain what changed.</p>
-<p>PDP, offer, pricing, cart behavior, subscription framing, image hierarchy, copy, and checkout flow are all major variables.</p>
-<p>Changing several at once can produce a result without producing learning.</p>
-<p>The rule:</p>
-<p><strong>if the goal is learning, isolate the variable.</strong></p>
-<p>A better sequence:</p>
+<p>Changing several major variables at once creates confusion, not learning.</p>
+<p>PDP and offer are both giant levers. Test them carefully.</p>
+<p>A useful sequence:</p>
 <ol>
 <li>current PDP + current offer</li>
 <li>new PDP + current offer</li>
 <li>new PDP + new offer</li>
 <li>new PDP + new offer + post-purchase layer</li>
 </ol>
-<p>This avoids the common trap:</p>
-<p>“it won” but nobody knows why.</p>
-<p>Or worse:</p>
-<p>“it lost” but the good part was buried under a different bad variable.</p>
-<hr>
-<h2 id="speed-is-only-leverage-when-the-test-is-safe">Speed is only leverage when the test is safe</h2>
-<p>Fast execution is valuable only when paired with judgment.</p>
-<p>The evidence shows a repeated failure mode:</p>
-<ul>
-<li>acting before reducing the test</li>
-<li>involving suppliers too early</li>
-<li>moving live funnel paths before variable clarity</li>
-<li>relying on assumptions as source of truth</li>
-<li>fixing after conversion damage appears</li>
-</ul>
-<p>The better execution standard:</p>
-<ol>
-<li>define the risky assumption</li>
-<li>reduce it to the smallest safe customer-facing test</li>
-<li>avoid supplier/ops complexity until the idea earns it</li>
-<li>isolate the variable</li>
-<li>define expected metric movement</li>
-<li>limit exposure</li>
-<li>capture before/after state</li>
-<li>monitor early signal</li>
-<li>roll back quickly if the signal is bad</li>
-</ol>
-<p>Speed without rollback logic is not speed.</p>
-<p>It is rework with higher stakes.</p>
-<hr>
-<h2 id="a-test-without-memory-is-wasted-intelligence">A test without memory is wasted intelligence</h2>
-<p>A CRO engine needs a durable experiment record.</p>
-<p>Not because documentation is nice.</p>
-<p>Because without memory, every test dies in chat, calls, screenshots, and people’s heads.</p>
-<p>The minimum test record:</p>
+<h3 id="5-operating-memory">5. operating memory</h3>
+<p>The Head of CRO owns the test ledger.</p>
+<p>The minimum record:</p>
 <ul>
 <li>date</li>
 <li>owner</li>
-<li>page / offer touched</li>
-<li>exact variable changed</li>
-<li>hypothesis</li>
+<li>page/funnel</li>
+<li>traffic source</li>
 <li>control screenshot</li>
 <li>variant screenshot</li>
-<li>traffic/sample size</li>
+<li>exact variable changed</li>
+<li>hypothesis</li>
+<li>sample size / traffic</li>
 <li>CVR</li>
 <li>AOV</li>
 <li>RPV</li>
 <li>subscription take rate</li>
-<li>retention or rebill signal where relevant</li>
+<li>CPA / ROAS where relevant</li>
+<li>LTV/rebill signal where relevant</li>
+<li>result</li>
 <li>decision</li>
 <li>next action</li>
 </ul>
-<p>The point is not admin.</p>
-<p>The point is compounding.</p>
-<p>A team should be able to look at the record and know:</p>
-<ul>
-<li>what was believed</li>
-<li>what was tested</li>
-<li>what happened</li>
-<li>what was learned</li>
-<li>what should happen next</li>
-</ul>
-<p>If the team needs another call to reconstruct the test, the record failed.</p>
+<p>If the team needs a call to reconstruct what happened, the system failed.</p>
 <hr>
-<h2 id="implementation-pod-truth">Implementation pod truth</h2>
-<p>The implementation pod exists to turn high-intent CRO thinking into shipped customer-facing tests.</p>
-<p>The pod needs three distinct brains:</p>
+<h1 id="3-head-of-cro-what-not-to-focus-on">3. Head of CRO: what not to focus on</h1>
+<p>The evidence shows a clear trap:</p>
+<p><strong>The Head of CRO gets pulled into low-leverage execution because the implementation pod cannot translate intent into output.</strong></p>
+<p>That must be protected against.</p>
+<h2 id="do-not-focus-on-pure-aesthetic-execution">Do not focus on pure aesthetic execution</h2>
+<p>The Head of CRO should define:</p>
+<ul>
+<li>customer mechanism</li>
+<li>section purpose</li>
+<li>hierarchy</li>
+<li>proof needed</li>
+<li>offer logic</li>
+<li>decision flow</li>
+<li>success criteria</li>
+</ul>
+<p>The designer should turn this into high-trust visual execution.</p>
+<p>If the Head of CRO is manually making design variants, fixing spacing, fighting typography, or generating every visual direction, the designer is creating negative leverage.</p>
+<h2 id="do-not-become-the-developer-s-project-manager">Do not become the developer’s project manager</h2>
+<p>The Head of CRO should not chase:</p>
+<ul>
+<li>basic implementation status</li>
+<li>file-level confusion</li>
+<li>repeated QA misses</li>
+<li>analytics that should have been preserved</li>
+<li>rollback logic that should have been defined upfront</li>
+<li>vague technical blockers with no proposed solution</li>
+</ul>
+<p>A good developer brings:</p>
+<ul>
+<li>what changed</li>
+<li>what files changed</li>
+<li>how it was tested</li>
+<li>what risks remain</li>
+<li>how to roll back</li>
+<li>when it can go live</li>
+</ul>
+<h2 id="do-not-over-index-on-ops-and-cx-unless-it-affects-front-end-efficiency">Do not over-index on ops and CX unless it affects front-end efficiency</h2>
+<p>The Head of CRO can use support messages, complaints, reviews, and CS patterns as customer research.</p>
+<p>But the role should not drift into owning support operations.</p>
+<p>The useful question is:</p>
+<p><strong>what does this customer signal tell us about the page, offer, promise, product education, or subscription expectation?</strong></p>
+<h2 id="do-not-chase-random-novelty">Do not chase random novelty</h2>
+<p>New ideas are cheap.</p>
+<p>The Head of CRO should prioritize:</p>
+<ul>
+<li>expanding proven belief shifts</li>
+<li>improving known offer bottlenecks</li>
+<li>fixing conversion leaks with evidence</li>
+<li>turning customer research into page tests</li>
+<li>lifting AOV/RPV without damaging retention</li>
+</ul>
+<p>Random new page formats, gifts, quizzes, or upsells are only valuable if tied to a specific mechanism.</p>
+<h2 id="do-not-mistake-activity-for-leverage">Do not mistake activity for leverage</h2>
+<p>Busy work includes:</p>
+<ul>
+<li>untracked page tweaks</li>
+<li>tests without hypotheses</li>
+<li>redesigning without customer reason</li>
+<li>copying competitor surfaces</li>
+<li>chasing tools</li>
+<li>long meetings without shipped decisions</li>
+<li>supplier/ops motion before customer signal exists</li>
+<li>implementation before variable clarity</li>
+</ul>
+<p>The CRO standard is not “things happened.”</p>
+<p>The standard is:</p>
+<p><strong>did we learn something useful or make traffic more valuable?</strong></p>
+<hr>
+<h1 id="4-head-of-cro-success-scorecard">4. Head of CRO success scorecard</h1>
+<h2 id="outcome-metrics">outcome metrics</h2>
+<p>Track these at the funnel/product level where possible:</p>
+<ul>
+<li>RPV</li>
+<li>AOV</li>
+<li>CVR, but never alone</li>
+<li>CPA / ROAS impact</li>
+<li>first-90-day LTV:CAC</li>
+<li>subscription take rate</li>
+<li>monthly subscription value</li>
+<li>rebill quality</li>
+<li>post-purchase upsell take rate</li>
+<li>checkout completion for checkout-only tests</li>
+<li>profit per visitor / profit per customer where possible</li>
+</ul>
+<h2 id="process-metrics">process metrics</h2>
+<ul>
+<li>1–2 meaningful active tests per week</li>
+<li>clean test ledger updated weekly</li>
+<li>every test has hypothesis + exact variable</li>
+<li>before/after screenshots captured</li>
+<li>customer research used in test design</li>
+<li>test results interpreted without false positives</li>
+<li>designer/dev briefs include success criteria</li>
+<li>weak links cut or escalated quickly</li>
+<li>time from idea → live test keeps shrinking</li>
+</ul>
+<h2 id="quality-metrics">quality metrics</h2>
+<ul>
+<li>no production rollout without proof</li>
+<li>no duplicated SKU/product chaos unless absolutely required</li>
+<li>no test where attribution is impossible</li>
+<li>no “it won” without knowing why</li>
+<li>no “it lost” without knowing what variable failed</li>
+<li>no page/design launch without mobile QA</li>
+<li>no data readback based on one isolated metric</li>
+</ul>
+<h2 id="weekly-head-of-cro-rhythm">weekly Head of CRO rhythm</h2>
+<p>Every week should answer:</p>
 <ol>
-<li><strong>CRO / commercial owner:</strong> customer truth, offer logic, prioritization, readback, test design.</li>
-<li><strong>Designer:</strong> trust, hierarchy, premium feel, clarity, taste, visual mechanism.</li>
-<li><strong>Developer:</strong> AI-native Shopify execution, tracking safety, fast iteration, rollback discipline.</li>
+<li>what did we learn from customers?</li>
+<li>what tests went live?</li>
+<li>what did each test change exactly?</li>
+<li>what moved: RPV, AOV, CVR, sub take rate, CPA, rebill signal?</li>
+<li>what is being killed?</li>
+<li>what is being compounded?</li>
+<li>what is the next highest-leverage test?</li>
+<li>what is blocking implementation speed?</li>
+<li>who is creating leverage and who is creating drag?</li>
 </ol>
-<p>The designer is not just a Figma executor.</p>
-<p>The developer is not just a ticket closer.</p>
-<p>Both need to understand why the page exists before touching pixels or code.</p>
-<p>A good designer reduces the CRO owner’s cognitive load.</p>
-<p>A weak designer creates hidden work by needing every commercial, hierarchy, and taste decision explained.</p>
-<p>A good developer turns clear scope into production-ready output fast.</p>
-<p>A weak developer creates hidden work through delays, fragile implementation, tracking mistakes, unclear ownership, and hourly drag.</p>
-<p>For scoped production-like Shopify work, the expected cadence should often be <strong>same day to 24h</strong> when scope is clear.</p>
-<p>If implementation takes days before the business can even see data, the cost is not only dev time.</p>
-<p>The cost is delayed learning.</p>
 <hr>
-<h2 id="ai-native-execution-needs-judgment">AI-native execution needs judgment</h2>
-<p>AI-native does not mean “uses AI tools.”</p>
-<p>It means the person can compress the path from idea to working artifact without losing judgment.</p>
-<p>Bad AI-native work creates generic output faster.</p>
-<p>Good AI-native work creates sharper output faster.</p>
-<p>The difference is taste, context, and ability to verify.</p>
-<p>For developers, AI should compress:</p>
+<h1 id="5-the-biggest-cro-learnings-from-the-case-evidence">5. The biggest CRO learnings from the case evidence</h1>
+<h2 id="learning-1-proof-before-production-rollout">learning 1: proof before production rollout</h2>
+<p>A change can look obvious and still damage conversion.</p>
+<p>Do not roll a major cart, checkout, offer, or PDP change to 100% of traffic without proof.</p>
+<p>Controlled exposure beats confidence.</p>
+<p>The correct standard:</p>
 <ul>
-<li>implementation speed</li>
-<li>debugging</li>
-<li>refactoring</li>
-<li>integration work</li>
+<li>test on limited traffic</li>
+<li>isolate the variable</li>
+<li>preserve the control</li>
+<li>define rollback</li>
+<li>compare meaningful metrics</li>
+<li>only then scale</li>
+</ul>
+<h2 id="learning-2-impossible-to-test-is-usually-weak-thinking">learning 2: “impossible to test” is usually weak thinking</h2>
+<p>If something matters enough, find a way to isolate it.</p>
+<p>Examples of better thinking:</p>
+<ul>
+<li>split by direct page links</li>
+<li>use page A/page B instead of messy redirect scripts</li>
+<li>use Meta/ABO/direct-link tests for front-end tests</li>
+<li>use checkout-only testing tools when checkout is the variable</li>
+<li>avoid app/tool contamination when source traffic matters</li>
+</ul>
+<p>“Not possible” should come with technical proof, alternatives, and risk tradeoffs.</p>
+<h2 id="learning-3-root-cause-beats-reaction">learning 3: root cause beats reaction</h2>
+<p>A strong operator asks why repeatedly.</p>
+<p>Weak pattern:</p>
+<p>metric drops → panic → change something → more confusion</p>
+<p>Strong pattern:</p>
+<p>metric drops → identify possible variables → isolate likely cause → test/rollback safely → record learning</p>
+<p>The Head of CRO must know which variables are live at any moment.</p>
+<h2 id="learning-4-cac-to-first-90-day-ltv-matters-more-than-isolated-cvr">learning 4: CAC to first-90-day LTV matters more than isolated CVR</h2>
+<p>For paid acquisition, CVR is only one input.</p>
+<p>The real question:</p>
+<p><strong>can the funnel acquire a customer profitably based on what that customer is worth over the first 2–3 months?</strong></p>
+<p>This makes subscription take rate, AOV, rebill quality, cadence, and offer structure central CRO metrics.</p>
+<h2 id="learning-5-customer-research-must-feed-page-decisions">learning 5: customer research must feed page decisions</h2>
+<p>Use:</p>
+<ul>
+<li>surveys</li>
+<li>FB comments</li>
+<li>reviews</li>
+<li>CS tickets</li>
+<li>cancellation reasons</li>
+<li>Clarity recordings</li>
+<li>heatmaps</li>
+<li>ad comment patterns</li>
+<li>support objections</li>
+</ul>
+<p>Not as “interesting context.”</p>
+<p>As inputs for:</p>
+<ul>
+<li>above-the-fold hierarchy</li>
+<li>FAQ links</li>
+<li>proof sections</li>
+<li>ingredient/mechanism education</li>
+<li>time-to-result framing</li>
+<li>offer logic</li>
+<li>subscription objections</li>
+<li>comparison blocks</li>
+</ul>
+<h2 id="learning-6-understanding-cannot-be-outsourced">learning 6: understanding cannot be outsourced</h2>
+<p>You can outsource execution.</p>
+<p>You can outsource research collection.</p>
+<p>You can outsource implementation.</p>
+<p>You cannot outsource understanding.</p>
+<p>The Head of CRO must understand the customer, the economics, the tests, and the consequence chain.</p>
+<p>If understanding lives only in agents, contractors, or scattered calls, the system is fragile.</p>
+<hr>
+<h1 id="6-designer-mission">6. Designer: mission</h1>
+<p>The designer’s job is not to make pages pretty.</p>
+<p>The designer’s job is to turn customer truth, offer logic, and brand direction into a page that makes the customer trust more, understand faster, and choose the higher-value path more naturally.</p>
+<p>The designer must think like a funnel architect.</p>
+<p>The designer owns visual conversion through:</p>
+<ul>
+<li>hierarchy</li>
+<li>trust</li>
+<li>premium feel</li>
+<li>warmth</li>
+<li>mechanism visualization</li>
+<li>proof presentation</li>
+<li>buy-box clarity</li>
+<li>mobile decision flow</li>
+<li>visual consistency</li>
+<li>product image persuasion</li>
+</ul>
+<p>A good designer makes the Head of CRO feel more powerful.</p>
+<p>A bad designer makes the Head of CRO explain every commercial and aesthetic decision.</p>
+<hr>
+<h1 id="7-designer-green-flags">7. Designer green flags</h1>
+<p>Strong designer signals:</p>
+<ul>
+<li>shows landing pages, PDPs, buy boxes, bundles, or offer modules</li>
+<li>has health/wellness/skincare/supplement or trust-heavy DTC examples</li>
+<li>explains the original input clearly</li>
+<li>explains what they personally designed</li>
+<li>explains why the hierarchy works</li>
+<li>understands visual anchoring and default choice</li>
+<li>designs mobile-first for paid traffic</li>
+<li>can balance premium + approachable</li>
+<li>uses proof, reviews, mechanism, and product imagery strategically</li>
+<li>creates 2–3 strong variants fast</li>
+<li>can surprise with taste without breaking conversion logic</li>
+<li>understands subscription/protocol framing</li>
+<li>can explain how each section changes belief or reduces risk</li>
+</ul>
+<p>The best designer can answer:</p>
+<p><strong>why would the customer believe more after this section?</strong></p>
+<hr>
+<h1 id="8-designer-red-flags">8. Designer red flags</h1>
+<p>Reject fast if the designer shows:</p>
+<ul>
+<li>generic supplement/dropship pages</li>
+<li>pretty branding with no offer logic</li>
+<li>fashion-only or social-graphic portfolio with no conversion work</li>
+<li>weak spacing/padding/typography discipline</li>
+<li>too many colors</li>
+<li>no buy-box examples</li>
+<li>no bundle/subscription/module examples</li>
+<li>no mobile decision flow thinking</li>
+<li>cannot explain hierarchy</li>
+<li>cannot explain customer psychology</li>
+<li>talks only about “clean design”</li>
+<li>needs endless instruction</li>
+<li>imitates references literally</li>
+<li>cannot connect design to RPV, AOV, trust, or subscription take rate</li>
+</ul>
+<p>A designer who needs constant taste correction is not cheap.</p>
+<p>They are expensive because they consume the Head of CRO’s brain.</p>
+<hr>
+<h1 id="9-designer-proof-of-competence">9. Designer proof of competence</h1>
+<p>Portfolio is not enough.</p>
+<p>Ask for proof in this format:</p>
+<ol>
+<li>what were you given?</li>
+<li>what did you personally design?</li>
+<li>what was the business/conversion goal?</li>
+<li>why did you choose this structure?</li>
+<li>why did you choose this visual direction?</li>
+<li>how did you balance trust and boldness?</li>
+<li>what changed because of the work?</li>
+<li>what would you improve if optimizing for RPV, not just CVR?</li>
+</ol>
+<p>Require a max <strong>3-minute Loom</strong>.</p>
+<p>No life story.</p>
+<p>No vague “we.”</p>
+<p>Input → thinking → output → result.</p>
+<h2 id="designer-paid-test">designer paid test</h2>
+<p>Give:</p>
+<ul>
+<li>current Nuora PDP or landing-page context</li>
+<li>customer avatar notes</li>
+<li>offer goal</li>
+<li>3–5 reference brands</li>
+<li>target: increase perceived value and subscription/offer take rate</li>
+</ul>
+<p>Ask for:</p>
+<ul>
+<li>2–3 hero directions</li>
+<li>one offer/buy-box direction</li>
+<li>one trust/proof section</li>
+<li>explanation of visual hierarchy</li>
+<li>mobile version</li>
+</ul>
+<p>Pass if:</p>
+<ul>
+<li>variants are fast</li>
+<li>hierarchy is clear</li>
+<li>offer feels more valuable</li>
+<li>trust improves</li>
+<li>mobile is strong</li>
+<li>it feels premium but human</li>
+<li>customer proof is integrated naturally</li>
+<li>there is no generic supplement feel</li>
+</ul>
+<p>Fail if:</p>
+<ul>
+<li>everything has equal visual weight</li>
+<li>offer tiers are not guided</li>
+<li>page looks sterile or cheap</li>
+<li>proof feels pasted in</li>
+<li>visual direction copies references too closely</li>
+<li>designer cannot explain why the customer would trust it</li>
+</ul>
+<hr>
+<h1 id="10-developer-mission">10. Developer: mission</h1>
+<p>The developer’s job is not to close tickets.</p>
+<p>The developer’s job is to turn CRO/design intent into reliable customer-facing implementation fast enough to create data.</p>
+<p>The developer must think like a revenue engineer.</p>
+<p>They need to understand:</p>
+<ul>
+<li>Shopify theme work</li>
+<li>CheckoutChamp / checkout flows</li>
+<li>subscription logic</li>
+<li>bundles and offer sections</li>
+<li>sticky ATC</li>
+<li>buy-box behavior</li>
+<li>cart/checkout implications</li>
+<li>tracking events</li>
+<li>pixels</li>
+<li>analytics preservation</li>
+<li>page speed</li>
+<li>test isolation</li>
+<li>rollback</li>
+<li>QA</li>
+<li>agentic coding workflows</li>
+</ul>
+<p>The developer is successful when a clear scoped section can move from intent/design to working implementation in <strong>same day to 24h</strong>.</p>
+<p>Slow dev does not just cost dev money.</p>
+<p>Slow dev delays learning.</p>
+<hr>
+<h1 id="11-developer-green-flags">11. Developer green flags</h1>
+<p>Strong developer signals:</p>
+<ul>
+<li>shows real Shopify builds, not basic theme tweaks</li>
+<li>can explain files touched</li>
+<li>can explain technical tradeoffs simply</li>
+<li>uses Codex / Claude Code / Cursor / Hermes-style agents with judgment</li>
+<li>ships scoped work same day or within 24h</li>
+<li>preserves analytics</li>
+<li>thinks about rollback before launch</li>
+<li>tests mobile carefully</li>
+<li>avoids app bloat unless justified</li>
+<li>can implement custom offer/buy-box sections</li>
+<li>understands checkout and subscription impact</li>
+<li>asks few but high-quality questions</li>
+<li>sends concise implementation summaries</li>
+<li>reduces management drag immediately</li>
+</ul>
+<p>A good developer’s update sounds like:</p>
+<ul>
+<li>shipped X</li>
+<li>files touched: A/B/C</li>
+<li>preserved analytics event Y</li>
+<li>tested on mobile/desktop</li>
+<li>risk: Z</li>
+<li>rollback: revert commit or disable section</li>
+<li>ready for QA / live</li>
+</ul>
+<hr>
+<h1 id="12-developer-red-flags">12. Developer red flags</h1>
+<p>Reject fast if the developer shows:</p>
+<ul>
+<li>hourly-rinsing mindset</li>
+<li>vague estimates</li>
+<li>manual-first workflow</li>
+<li>no AI-native coding process</li>
+<li>lots of process, little output</li>
+<li>cannot explain what they personally did</li>
+<li>says “not possible” without proof or alternatives</li>
+<li>treats tracking as someone else’s job</li>
+<li>uses apps as default instead of clean implementation</li>
+<li>does not understand rollback</li>
+<li>mutates live store carelessly</li>
+<li>cannot move a scoped section within 24h</li>
+<li>needs every micro-step explained</li>
+<li>cannot communicate simply</li>
+</ul>
+<p>Hardworking is not enough.</p>
+<p>The evidence is clear:</p>
+<p><strong>logged hours and saved changes do not equal shipped progress.</strong></p>
+<p>The metric is shipped clean artifact per day, with analytics and rollback intact.</p>
+<hr>
+<h1 id="13-developer-proof-of-competence">13. Developer proof of competence</h1>
+<p>Ask every developer:</p>
+<ol>
+<li>show 2–3 ecommerce builds you personally implemented</li>
+<li>what was the original input?</li>
+<li>what did you personally do?</li>
+<li>what was the hardest technical detail?</li>
+<li>what tools did you use?</li>
+<li>how did AI help you ship faster?</li>
+<li>how did you QA it?</li>
+<li>what tracking or checkout logic was involved?</li>
+<li>what was the rollback plan?</li>
+<li>how fast did you complete it?</li>
+</ol>
+<p>Require a max <strong>3-minute Loom</strong>.</p>
+<p>No vague “we.”</p>
+<h2 id="developer-paid-test">developer paid test</h2>
+<p>Ask for one production-like Shopify section from Figma/Lovable:</p>
+<ul>
+<li>offer/buy-box with subscription logic</li>
+<li>mobile-first</li>
+<li>analytics event preserved</li>
+<li>no app bloat unless justified</li>
+<li>clear QA notes</li>
+<li>clear rollback plan</li>
+<li>files touched summary</li>
+<li>same-day or 24h turnaround</li>
+</ul>
+<p>Pass if:</p>
+<ul>
+<li>ships fast</li>
+<li>implementation matches design</li>
+<li>analytics preserved</li>
+<li>rollback clear</li>
+<li>mobile clean</li>
+<li>no bloated app dependency</li>
+<li>communication concise</li>
+<li>edge cases caught without prompting</li>
+</ul>
+<p>Fail if:</p>
+<ul>
+<li>asks for open-ended hourly work</li>
+<li>needs too much clarification</li>
+<li>ignores tracking</li>
+<li>cannot explain files touched</li>
+<li>no rollback plan</li>
+<li>no agentic workflow</li>
+<li>sends screenshots instead of working artifact</li>
+</ul>
+<hr>
+<h1 id="14-agentic-engineering-standard">14. Agentic engineering standard</h1>
+<p>Agentic engineering is a requirement because Nuora’s bottleneck is learning speed.</p>
+<p>But AI-native does not mean “uses AI tools.”</p>
+<p>It means:</p>
+<p><strong>can turn intent into verified working output faster without losing judgment.</strong></p>
+<p>Bad AI-native work:</p>
+<ul>
+<li>prompt dumping</li>
+<li>generic output</li>
+<li>unverified code</li>
+<li>hallucinated implementation</li>
+<li>broken tracking</li>
+<li>no QA</li>
+<li>no ownership</li>
+</ul>
+<p>Good AI-native work:</p>
+<ul>
+<li>clear decomposition</li>
+<li>scoped tasks</li>
+<li>fast prototype</li>
+<li>verified implementation</li>
+<li>tests/QA</li>
+<li>rollback plan</li>
+<li>concise summary</li>
+<li>reusable patterns</li>
+</ul>
+<h2 id="where-agents-should-be-used">where agents should be used</h2>
+<p>Use agents for:</p>
+<ul>
+<li>Figma/Lovable → Shopify section build</li>
+<li>variant generation</li>
+<li>code refactors</li>
 <li>QA checklists</li>
-<li>small internal tools</li>
-<li>Shopify section builds</li>
+<li>tracking audit</li>
+<li>speed/performance cleanup</li>
+<li>screenshot comparisons</li>
+<li>test ledger updates</li>
+<li>documentation from shipped work</li>
+<li>internal tools</li>
+<li>data extraction from transcripts, Discord, calls, reviews</li>
+<li>candidate proof-of-work analysis</li>
 </ul>
-<p>For designers, AI should compress:</p>
-<ul>
-<li>exploration</li>
-<li>moodboard direction</li>
-<li>visual alternatives</li>
-<li>asset generation</li>
-<li>prototyping</li>
-<li>iteration speed</li>
-</ul>
-<p>But AI should not replace:</p>
+<p>Do not use agents to replace:</p>
 <ul>
 <li>customer judgment</li>
-<li>commercial hierarchy</li>
-<li>trust calibration</li>
-<li>mechanism clarity</li>
-<li>QA</li>
-<li>taste</li>
+<li>offer strategy</li>
+<li>visual taste</li>
+<li>final QA</li>
+<li>decision ownership</li>
+<li>legal/medical claim review</li>
+<li>production responsibility</li>
 </ul>
-<p>The hidden metric:</p>
-<p><strong>does this person make the CRO owner more powerful or more drained?</strong></p>
+<h2 id="agentic-workflow-for-dev">agentic workflow for dev</h2>
+<ol>
+<li>define scope in one paragraph</li>
+<li>define acceptance criteria</li>
+<li>ask agent to inspect existing code/theme first</li>
+<li>ask for implementation plan</li>
+<li>execute in branch/duplicate theme where possible</li>
+<li>run local/static checks where available</li>
+<li>verify visually/mobile</li>
+<li>preserve analytics</li>
+<li>write rollback plan</li>
+<li>summarize files touched and risks</li>
+</ol>
+<p>If a developer cannot run this workflow, they are not AI-native enough for the pod.</p>
 <hr>
-<h2 id="prioritization-is-determined-by-the-score">Prioritization is determined by the score</h2>
-<p>Activity is not progress.</p>
-<p>Effort is not impact.</p>
-<p>A task matters if it moves or protects one of the core business levers:</p>
+<h1 id="15-the-operating-cadence">15. The operating cadence</h1>
+<h2 id="weekly-cro-pod-meeting">weekly CRO pod meeting</h2>
+<p>Agenda:</p>
+<ol>
+<li>top business constraint this week</li>
+<li>customer insight discovered</li>
+<li>tests live now</li>
+<li>tests launched last week</li>
+<li>results and readback</li>
+<li>offer/page/creative mismatch spotted</li>
+<li>next 1–2 tests</li>
+<li>designer blockers</li>
+<li>developer blockers</li>
+<li>decisions needed from Nick</li>
+</ol>
+<p>Rule:</p>
+<p>No meeting should end without:</p>
 <ul>
-<li>customers acquired</li>
+<li>owner</li>
+<li>test</li>
+<li>deadline</li>
+<li>expected metric movement</li>
+<li>next checkpoint</li>
+</ul>
+<h2 id="daily-async-update-format">daily async update format</h2>
+<p>Head of CRO:</p>
+<ul>
+<li>live tests</li>
+<li>readback</li>
+<li>next decision</li>
+<li>blockers</li>
+</ul>
+<p>Designer:</p>
+<ul>
+<li>sections delivered</li>
+<li>variants delivered</li>
+<li>open questions</li>
+<li>next delivery time</li>
+</ul>
+<p>Developer:</p>
+<ul>
+<li>shipped artifact</li>
+<li>files touched</li>
+<li>QA done</li>
+<li>risk/rollback</li>
+<li>next delivery time</li>
+</ul>
+<h2 id="test-ledger-fields">test ledger fields</h2>
+<ul>
+<li>test ID</li>
+<li>date launched</li>
+<li>owner</li>
+<li>page/funnel</li>
+<li>traffic source</li>
+<li>control URL</li>
+<li>variant URL</li>
+<li>hypothesis</li>
+<li>exact variable</li>
+<li>screenshots</li>
+<li>analytics source</li>
+<li>sample size</li>
 <li>CVR</li>
 <li>AOV</li>
 <li>RPV</li>
+<li>CPA</li>
 <li>subscription take rate</li>
-<li>LTV</li>
-<li>profit</li>
-<li>speed of learning</li>
-<li>reduced operational drag</li>
+<li>rebill/LTV note</li>
+<li>decision</li>
+<li>next action</li>
 </ul>
-<p>A strong operator can explain why this task, now, is the highest-leverage use of attention.</p>
-<p>Weak prioritization sounds productive but needs somebody else to translate it into business value.</p>
-<p>Strong prioritization is obvious from the score.</p>
 <hr>
-<h2 id="strong-proof-of-work">Strong proof of work</h2>
-<p>For design and development, portfolios are not enough.</p>
-<p>The useful proof is:</p>
+<h1 id="16-bullshit-filters">16. Bullshit filters</h1>
+<p>These are time-wasters:</p>
 <ul>
-<li>what were you given?</li>
-<li>what did you personally do?</li>
-<li>what did you decide?</li>
-<li>why did you choose this direction?</li>
-<li>how long did it take?</li>
-<li>what tradeoffs did you make?</li>
-<li>what changed because of your work?</li>
-<li>what would you improve if optimizing for RPV, not just CVR?</li>
+<li>page redesigns without a customer mechanism</li>
+<li>changes without before/after screenshots</li>
+<li>“testing” without traffic-source clarity</li>
+<li>offer changes judged only by CVR</li>
+<li>subscription framing treated as a discount toggle</li>
+<li>designers who only talk aesthetics</li>
+<li>developers who only talk hours</li>
+<li>AI use without verification</li>
+<li>competitor copying without extracting principle</li>
+<li>meetings that do not end in shipped decisions</li>
+<li>supplier/ops motion before customer signal</li>
+<li>building dashboards before defining decision use</li>
+<li>giving people upside without a scorecard</li>
+<li>retaining people who create hidden cognitive drag</li>
 </ul>
-<p>A useful proof-of-work video can be short.</p>
-<p>Three minutes is enough if the person is sharp.</p>
-<p>The best format:</p>
-<ol>
-<li>input</li>
-<li>thinking</li>
-<li>output</li>
-<li>result or learning</li>
-</ol>
-<p>People who cannot explain this cleanly usually create management drag later.</p>
 <hr>
-<h2 id="what-the-evidence-keeps-repeating">What the evidence keeps repeating</h2>
-<p>Across messages, calls, transcripts, and external patterns, the same operating truth repeats:</p>
-<p>CRO leverage does not come from more ideas.</p>
-<p>It comes from converting the right ideas into clean tests faster than competitors can learn.</p>
-<p>That requires:</p>
+<h1 id="17-what-good-looks-like">17. What “good” looks like</h1>
+<p>The machine is working when:</p>
 <ul>
-<li>customer mechanism before tactic</li>
-<li>offer architecture before page decoration</li>
-<li>trust design before aesthetic preference</li>
-<li>RPV before isolated CVR</li>
-<li>subscription continuity before discount framing</li>
-<li>controlled tests before broad implementation</li>
-<li>experiment memory before scattered chat</li>
-<li>AI-native speed with human judgment</li>
-<li>implementation pod that reduces cognitive load</li>
+<li>the Head of CRO has a clear weekly test roadmap</li>
+<li>designer turns strategy into high-trust sections without babysitting</li>
+<li>developer ships scoped work same day/24h with QA and rollback</li>
+<li>every test has a ledger entry</li>
+<li>customer research changes page hierarchy</li>
+<li>offer tests measure RPV/AOV/subscription, not just CVR</li>
+<li>winning angles are expanded before chasing novelty</li>
+<li>agents compress build/research time</li>
+<li>Nick is asked for fewer low-level decisions</li>
+<li>the business learns faster every week</li>
 </ul>
-<p>The failure pattern is:</p>
-<p><strong>real problem → fast activity → premature implementation → unclear variable → senior reframe → partial correction → repeated pattern.</strong></p>
-<p>The winning pattern is:</p>
-<p><strong>real problem → customer/root-cause mechanism → smallest safe test → isolated variable → controlled launch → clean record → score-based decision → compounding learning.</strong></p>
-<hr>
-<h2 id="final-standard">Final standard</h2>
-<p>The CRO engine is healthy when every major idea can move through this loop:</p>
-<ol>
-<li>customer truth identified</li>
-<li>economic lever selected</li>
-<li>offer/design hypothesis formed</li>
-<li>implementation scope reduced</li>
-<li>variable isolated</li>
-<li>test shipped fast</li>
-<li>data captured cleanly</li>
-<li>result interpreted correctly</li>
-<li>learning stored permanently</li>
-<li>next test becomes sharper</li>
-</ol>
-<p>That is the machine.</p>
-<p>Not a page.</p>
-<p>Not a role.</p>
-<p>Not a design file.</p>
-<p>A compounding system for turning customer insight into more valuable traffic, stronger subscriptions, better retention, and faster scale.</p>
-</article>
+<p>The strongest version of this pod creates a compounding loop:</p>
+<p><strong>customer truth → sharper offer → better page → cleaner test → faster build → real data → stored learning → better next test.</strong></p>
+<p>That is the source of truth.</p>
+<p>Not “hire a designer.”</p>
+<p>Not “hire a developer.”</p>
+<p>Not “make better pages.”</p>
+<p>Build the implementation machine that makes every high-intent idea become a clean test fast.</p></article>
 </main>
 </div>
 </body>
